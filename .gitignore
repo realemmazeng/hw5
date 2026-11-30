@@ -1,0 +1,7 @@
+# Build output
+/build/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.support/tests/references/*/bin/
